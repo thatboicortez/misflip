@@ -1,0 +1,1 @@
+import{pt as e,s as n,t}from"./show-CHPLctNL.js";import{r,t as i}from"./page-qoCRc24R.js";var a=e();document.title=`${r.title} · ${n}`,document.documentElement.lang=r.language,t(a.jsx(i,{kind:`privacy`}));
