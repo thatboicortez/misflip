@@ -1,1 +1,0 @@
-import{c as e,mt as n,t}from"./show-hFd9qPzG.js";import{r,t as i}from"./page-IB_ZJHaU.js";var a=n();document.title=`${r.title} · ${e}`,document.documentElement.lang=r.language,t(a.jsx(i,{kind:`privacy`}));
