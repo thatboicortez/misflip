@@ -1,1 +1,0 @@
-import{c as e,mt as r,t}from"./show-B72SLz4X.js";import{n,t as i}from"./page-DOi2tdRn.js";var a=r();document.title=`${n.title} · ${e}`,document.documentElement.lang=n.language,t(a.jsx(i,{kind:`help`}));
