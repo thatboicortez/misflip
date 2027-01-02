@@ -1,0 +1,1 @@
+var e=t=>Object.fromEntries(Object.entries(t).map(([t,n])=>[t,typeof n==`string`?n.split(/({{\w+}})/).map(e=>e.startsWith(`{{`)?e:e.replace(/\p{L}+/gu,e=>e+e.slice(0,Math.ceil(e.length*.4)))).join(``):e(n)]));export{e as longer};
